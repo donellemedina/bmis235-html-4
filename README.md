@@ -1,11 +1,13 @@
-# BMIS 235 · HTML-3 · Links + CSS: Your Own Site
+# HTML-4: YOUR SITE NAME
+**By:** YOUR NAME (YOUR-GU-USERNAME)
+**Live site:** https://donellemedina.github.io/bmis235-html-4/
 
-**Name:** YOUR NAME
+My path
+Path 1 · By hand, and why I picked it.
+I picked it because I wanted to refine my own skills on HTML and not rely on AI. I also think it's just pretty cool to do something with your own hands and create!
+
+**Name:** Donelle Medina
 **GU username:** YOUR-GU-USERNAME
-
-My live page: https://YOUR-GITHUB-USERNAME.github.io/bmis235-html-3/
-
-Instructions: https://gu-27.github.io/html-module/html-3.html
 
 ## What's in this folder
 
